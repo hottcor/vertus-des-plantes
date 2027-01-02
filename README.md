@@ -1,4 +1,4 @@
-# Vertus des plantes sur le corps
+# Plantes et Traditions
 
 Site gratuit qui recense les coutumes et traditions liées aux plantes du monde, organe par organe.
 
